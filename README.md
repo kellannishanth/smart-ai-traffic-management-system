@@ -41,8 +41,9 @@ Normal traffic lights run on fixed timers. They cannot react to real traffic, an
 
 ## Results (from the project report)
 - Vehicle detection accuracy of **over 95%**
-- Ambulance model: accuracy rose from about 89% to **94.28%** over 5 training epochs while the loss went down!
-- [Ambulance model accuracy and loss] (smart-ai-traffic-management-system/ambulance-model-accuracy-loss.jpg)
+- Ambulance model: accuracy rose from about 89% to **94.28%** over 5 training epochs while the loss went down
+
+![Ambulance model accuracy and loss](smart-ai-traffic-management-system/ambulance-model-accuracy-loss.jpg)
 
 - Priority green signal triggered **within two seconds** of finding an ambulance
 
