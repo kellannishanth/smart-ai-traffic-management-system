@@ -1,6 +1,6 @@
 # Smart AI-Based Traffic Management System
 
-BE Computer Science and Engineering final-year project, Vel Tech Multi Tech Dr. Rangarajan Dr. Sakunthala Engineering College (Anna University), 2025. Team project.
+BE Computer Science and Engineering final-year project, Vel Tech Multi Tech Dr. Rangarajan Dr. Sakunthala Engineering College (Anna University), 2025.
 
 ## The problem
 Normal traffic lights run on fixed timers. They cannot react to real traffic, and ambulances get stuck in queues.
@@ -35,7 +35,7 @@ Normal traffic lights run on fixed timers. They cannot react to real traffic, an
 **Vehicle count over time and signal time**
 ![Vehicle count graph](images/vehicle-count-graph.jpg)
 
-## Results (from the project report)
+## Results
 - Vehicle detection accuracy of **over 95%**
 - Ambulance model: accuracy rose from about 89% to **94.28%** over 5 training epochs while the loss went down
 
