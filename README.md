@@ -2,10 +2,6 @@
 
 BE Computer Science and Engineering final-year project, Vel Tech Multi Tech Dr. Rangarajan Dr. Sakunthala Engineering College (Anna University), 2025. Team project.
 
-**My part:** *add what you built here, for example the model training, the web dashboard or the signal logic.*
-
-> 📄 **Project status:** this repository holds the project documentation and output screenshots. The full source code is not included.
-
 ## The problem
 Normal traffic lights run on fixed timers. They cannot react to real traffic, and ambulances get stuck in queues.
 
